@@ -1,1 +1,1 @@
-Bem-vindo ao wiki Roblox-wiki!
+Bem-vindo ao wiki Noob piece!
